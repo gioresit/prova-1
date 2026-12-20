@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="X/~UUiD1MZIJo1CmYzR}" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="q3[*w16KZybNbG{*`lQT"><field name="LEDS">`
+        # # # # # 
+        # # . . # 
+        # # # . # 
+        # . . # # 
+        # # # # #
+        `</field></block></statement></block><block type="mecanumRobotV2_state" id="lOT//YW-aexCcnGa#U,:" disabled-reasons="pxt_automatic_disabled" x="258" y="167"><next><block type="mecanumRobotV2_Motor" id="0c|jiJQhC4Z+vYAr+j[0" disabled-reasons="pxt_automatic_disabled"><field name="M">LR.Upper_left</field><field name="D">MD.Forward</field><value name="speed"><shadow type="math_number_minmax" id="8jLU/aA=Bym@C$TfIrg}" disabled-reasons="pxt_automatic_disabled"><mutation min="0" max="100" label="Speed" precision="0"></mutation><field name="SLIDER">10</field></shadow></value><next><block type="mecanumRobotV2_setLed" id="ZL`xjp+wfO.%W3`Oy~0u" disabled-reasons="pxt_automatic_disabled"><field name="LedC">LedCount.Left</field><field name="LedS">LedState.ON</field></block></next></block></next></block></xml>
